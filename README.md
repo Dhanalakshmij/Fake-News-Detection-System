@@ -1,4 +1,4 @@
-# Fake_News_Detection_System
+# Fake News Detection System
 
 A web application that fetches live news articles from the NewsAPI and uses a Machine Learning model to classify them as "Real News" or "Fake News".
 
@@ -41,8 +41,7 @@ Clone the Repository
 
 Bash
 
-git clone https://github.com/aryanrajrcotba/Fake_News_Detection_System.git
-cd your-repo-name
+git clone 
 Create a Virtual Environment
 
 Bash
